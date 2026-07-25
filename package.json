@@ -1,0 +1,21 @@
+{
+  "name": "sana-ai-agent",
+  "version": "1.0.0",
+  "description": "Sana AI Agent - Project-native AI workspace. 990+ skills, browser automation, office docs, Arabic & English.",
+  "main": "index.js",
+  "scripts": {
+    "start": "echo 'Visit https://sana.om to start using Sana AI Agent'",
+    "test": "echo '✅ Sana is ready to help. Visit https://sana.om'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sanaagent/sana-ai-agent.git"
+  },
+  "keywords": ["sana", "ai-agent", "ai", "oman", "arabic-ai", "productivity", "browser-automation"],
+  "author": "Mabahith for Research and Development (مبحث للبحث والتطوير)",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/sanaagent/sana-ai-agent/issues"
+  },
+  "homepage": "https://sana.om"
+}
